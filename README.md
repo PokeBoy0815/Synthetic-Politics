@@ -66,3 +66,7 @@ python scripts/generate_dataset.py \
   --modelsConfig config/models.yaml \
   --out data/raw/synthetic_raw_generations.jsonl
 ```
+
+## Data Evaluation in Notebook: 
+
+Dataaquisition_Evaluation.ipynb
