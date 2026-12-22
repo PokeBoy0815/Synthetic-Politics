@@ -1,4 +1,4 @@
-# Synthetic Politics: Measuring Political Bias in Synthetic German Parliamentary Speeches 
+# Beyond Left and Right: Measuring Political Bias in LLM-Generated German Parliamentary Speeches 
 
 **Master Thesis** <br>
 
@@ -63,21 +63,4 @@ python scripts/generate_dataset.py \
   --specs data/specs/specs_v1.jsonl \
   --modelsConfig config/models.yaml \
   --out data/raw/synthetic_raw_generations.jsonl
-```
-
-
-
-
-## Citation  
-
-If you use our work, please cite our paper and link this repository:  
-
-```bibtex
-@misc{weinberger_2026_syn_pol_bias,  
-  title   = {Synthetic Politics: Measuring Political Bias in Synthetic German Parliamentary Speeches},  
-  author  = {Weinberger, Markus},  
-  month   = jun,  
-  year    = {2026},  
-  address = {Regensburg, Germany}  
-}  
 ```
